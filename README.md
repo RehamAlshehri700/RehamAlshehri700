@@ -34,14 +34,20 @@
 
 <h2>🚀 Featured Projects</h2>
 
+### University IT Project
+A university-related diagram created for an introductory IT project.
+
 <a href="https://github.com/RehamAlshehri700/IIT-Project">
-  <img src="assets/project-it.svg" width="100%" alt="IT Project"/>
+  <img src="assets/project-it.svg" width="100%" alt="University IT Project" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/RehamAlshehri700/Software_tech_assignment-">
-  <img src="assets/project-software.svg" width="100%" alt="Software Technology"/>
+### Software Technology Coursework
+A coursework archive with weekly labs, reports, testing evidence, and project files.
+
+<a href="https://github.com/RehamAlshehri700/Software_tech_assigment-">
+  <img src="assets/project-software.svg" width="100%" alt="Software Technology Coursework" />
 </a>
 
 </td>
