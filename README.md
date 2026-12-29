@@ -48,6 +48,20 @@ Four university projects covering Boolean logic, Python programming, web develop
 
 <br/><br/>
 
+### Database Design
+Relational database designs, original ER diagrams, SQL query exercises, and 3NF normalization.
+
+<a href="https://github.com/RehamAlshehri700/Database-Design">
+  <img src="assets/project-database.svg" width="100%" alt="Database Design Academic Portfolio" />
+</a>
+
+- [University Parking Office](https://github.com/RehamAlshehri700/Database-Design/tree/main/01-university-parking-office)
+- [Reliable Rentals](https://github.com/RehamAlshehri700/Database-Design/tree/main/02-reliable-rentals)
+- [SQL Query Collection](https://github.com/RehamAlshehri700/Database-Design/tree/main/03-sql-query-collection)
+- [Film Database Normalization](https://github.com/RehamAlshehri700/Database-Design/tree/main/04-film-database-normalization)
+
+<br/><br/>
+
 ### Software Technology Coursework
 A coursework archive with weekly labs, reports, testing evidence, and project files.
 
