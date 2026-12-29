@@ -34,12 +34,17 @@
 
 <h2>🚀 Featured Projects</h2>
 
-### University IT Project
-A university-related diagram created for an introductory IT project.
+### IIT Academic Projects
+Four university projects covering Boolean logic, Python programming, web development, and SQLite-backed desktop applications.
 
 <a href="https://github.com/RehamAlshehri700/IIT-Project">
-  <img src="assets/project-it.svg" width="100%" alt="University IT Project" />
+  <img src="assets/project-it.svg" width="100%" alt="IIT Academic Projects" />
 </a>
+
+- [Business Loan Decision Support System](https://github.com/RehamAlshehri700/IIT-Project/tree/main/04-business-loan-system)
+- [Australian Landscapes Website](https://github.com/RehamAlshehri700/IIT-Project/tree/main/03-australian-landscapes)
+- [Mars Climate Monitoring System](https://github.com/RehamAlshehri700/IIT-Project/tree/main/02-mars-climate-monitoring)
+- [Tank Control System](https://github.com/RehamAlshehri700/IIT-Project/tree/main/01-tank-control-system)
 
 <br/><br/>
 
