@@ -73,6 +73,18 @@ Python software and image-processing coursework, including a group machine-learn
 - [GUI and Image Processing Labs](https://github.com/RehamAlshehri700/Software_tech_assigment-/tree/main/Week_4_Lab)
 - [NumPy and OpenCV Labs](https://github.com/RehamAlshehri700/Software_tech_assigment-/tree/main/Week_5_Lab)
 
+<br/><br/>
+
+### PPIT — Hidden Utilities in Buildings
+A proposed IoT and BIM-based approach to maintenance safety, with stakeholder analysis, risk assessment, and a comparison of solution options.
+
+<a href="https://github.com/RehamAlshehri700/PPIT-Hidden-Utilities">
+  <img src="assets/project-ppit.svg" width="100%" alt="PPIT Hidden Utilities concept project" />
+</a>
+
+- [Project proposal and infographic](https://github.com/RehamAlshehri700/PPIT-Hidden-Utilities)
+- [System architecture and implementation plan](https://github.com/RehamAlshehri700/PPIT-Hidden-Utilities/blob/main/docs/proposed-system.md)
+
 </td>
 <td width="50%" valign="top">
 <h2>📊 GitHub Activity</h2>
