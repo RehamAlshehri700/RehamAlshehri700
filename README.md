@@ -63,11 +63,15 @@ Relational database designs, original ER diagrams, SQL query exercises, and 3NF 
 <br/><br/>
 
 ### Software Technology Coursework
-A coursework archive with weekly labs, reports, testing evidence, and project files.
+Python software and image-processing coursework, including a group machine-learning system for freshwater macroinvertebrate classification.
 
 <a href="https://github.com/RehamAlshehri700/Software_tech_assigment-">
   <img src="assets/project-software.svg" width="100%" alt="Software Technology Coursework" />
 </a>
+
+- [Macroinvertebrate Image Analysis System](https://github.com/RehamAlshehri700/Software_tech_assigment-/tree/main/macro-project) — my contribution: dataset indexing and EDA.
+- [GUI and Image Processing Labs](https://github.com/RehamAlshehri700/Software_tech_assigment-/tree/main/Week_4_Lab)
+- [NumPy and OpenCV Labs](https://github.com/RehamAlshehri700/Software_tech_assigment-/tree/main/Week_5_Lab)
 
 </td>
 <td width="50%" valign="top">
